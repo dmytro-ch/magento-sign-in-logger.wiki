@@ -2,7 +2,7 @@
 
 ## Version 1.0
 
-This module logs user info (id, name, email) and time to "var/log/customer.log" on each login.
+This module logs user info (id, name, email) and time into "var/log/customer.log" on each login.
 
 ![log file path](https://lh3.googleusercontent.com/72tDRTY0zmurp9mHU8WFusjyJt6S15XP91prQupyVqivRhIXEJNFhCQT93L44d582XFz5uLj2nulxXUpTKFdHJNuiaHkj5Nw6n2VbQrUIDA9VeQShgGqYsVZIygOm0SB46IaXO4YGk9CFojm_gx-kQiOIlBdoI4u62ZDpzKedJB-7L7v3ZBdEbKDBgsmFqlhU0KuxhZ-t3vQPko9CiBlT9qDRo2VCVksv8CtjIBkjfdR3NAo-HqoTx9oMb3kKK3lMRP7lHMvYEcnlhfCOaCYe4vDwaK8tgBMCdzNDRkSk8LgxjywobPZxuHYAg0aVIyXFmA6gfMpOaym-LGdrN4orLnh50r5PIywXnnZnt0xox-MGa58OSwDkJMZ5b4e6yxbLrXJZEnY4Oq7qRHgeNC2CQl9td2D4PzekbR7scgMPwLjqT8l6ZZngItt99yIDZguhLXyTY60eRZJZr25QQpreF64oLeeMcAY8ueK8pjY4w_rOUuLlRD0OkoNXCq9XX0C7XMI3hivBEOTNqiBrw0O9ozVu2lnnGXyUIpM1eDIDg=w274-h136-no)
 
