@@ -45,7 +45,7 @@ In this case we are writing data into 'logger_history' table on each login. But 
 
 
 It was decided to create a new controller for this part of issue. This way we can save functionality of our previous versions.
-But this time I've created the _Adminhtml controller_. You can access it by using the admin panel menu. Of course you have to be logged in admin panel to get access.
+I've created the _Adminhtml controller_. You can access it by using the admin panel menu. Of course you have to be logged in admin panel to get access.
 
 ![logger link in admin panel menu](https://lh3.googleusercontent.com/sEC7wiMNWwqJIpCgzUcbZ2OOesgyW9akmMiMUAlhKKyK4IxukDMke5X8ekeft9b_HI_qtwojDaA29P6eRr9-4U3Tdkn-FV3-v4YkV5np3IJWvWP48KkPkZYNVGa9Uu9Z7X5YiAatnv6OCOTFR1BeuJq9wMn0xfCVFRK_8HV65cLpIuDfwDZ_YawLKtmMoaC88lwZbJi7dUYanwMR7PUHWzgy9R3QVAaS0CHyab8rf4TbhGic2U4TuYVvNktezdq8hZpdkWHQLVsJgnxJHkUyNl_WxZJ7K5cGVgv2GW9jm9vlsk-wHvyrYSjVFJkNZIN5OaMdeVur7iZ06biWpiHvc6Sw9vnNWq38Jkx4divQ6nX898iv12wmtkM1iU1FPTg_LMm57d0k0d65MfxUTBIVSycq56IAUlopGu4DTaFa0U0G0V7yiQskWNqDvr99RpStOQKopfgEpf4o9qE1z3t1I1q9H1IoQwtUjsJ_yTdO0dGFJT99Om4Kc410UcwnvBJPUi3Sr33yDrA2zJae0rO5Og6wvHCqytSUB4gvX7C5bQ=w462-h245-no)
 
